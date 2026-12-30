@@ -9,6 +9,7 @@ El libro está en proceso de escritura. Los laboratorios se agregan a medida que
 | N.º | Capítulo | Laboratorio |
 | --- | --- | --- |
 | 1 | 1 | [Un chatbot de reglas](laboratorio-01-chatbot-de-reglas/) |
+| 2 | 2 | [Un perceptrón desde cero](laboratorio-02-perceptron/) |
 
 ## Cómo usarlo
 
